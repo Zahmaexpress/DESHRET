@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Deshret Jewelry AI",
+  "description": "AI-powered jewelry fitting, recommendation, and shopping assistant specializing in silver rings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
